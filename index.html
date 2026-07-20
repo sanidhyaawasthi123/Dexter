@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dexter Morgan — Character Intro</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Dexter Morgan</h1>
+      <nav class="meta">
+        <button id="themeToggle" aria-pressed="false" title="Toggle theme">Toggle Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="hero">
+      <div class="hero-image">
+        <!-- Replace the src with your own image -->
+        <img src="https://via.placeholder.com/520x720?text=Dexter" alt="Portrait of Dexter Morgan" />
+      </div>
+      <div class="hero-content">
+        <h2>Forensic blood-spatter analyst • Vigilante</h2>
+        <p class="lead">Dexter Morgan works for Miami Metro Homicide by day. He hunts those who escape justice by night. Calm, methodical, and driven by a precise code.</p>
+
+        <ul class="stats">
+          <li><strong>Occupation</strong><span>Blood Spatter Analyst</span></li>
+          <li><strong>Base</strong><span>Miami</span></li>
+          <li><strong>M.O.</strong><span>Precision & Silence</span></li>
+        </ul>
+
+        <div class="action-row">
+          <a href="#bio" class="btn">Read Bio</a>
+          <a href="#timeline" class="btn ghost">Episode Timeline</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="bio" class="card">
+      <h3>Biography</h3>
+      <p>Dexter Morgan was adopted by Harry Morgan after being found at a crime scene as a child. He learned to channel his violent impulses by following a strict code taught by his adoptive father: only kill those who deserve it, and always leave no trace. Dexter balances a life at Miami Metro with a secret nightly pursuit.</p>
+      <p class="muted">Note: This is a fan-style intro for the fictional character.</p>
+    </section>
+
+    <section id="traits" class="card grid-3">
+      <div>
+        <h4>Code</h4>
+        <p>Only targets those who are guilty and cannot be convicted by law; never kills innocents; remain meticulous.</p>
+      </div>
+      <div>
+        <h4>Skills</h4>
+        <p>Forensic analysis, evidence staging, stealth, patience, and tactical planning.</p>
+      </div>
+      <div>
+        <h4>Personality</h4>
+        <p>Quiet, analytical, emotionally reserved, but capable of forming attachments under certain conditions.</p>
+      </div>
+    </section>
+
+    <section id="quotes" class="card">
+      <h3>Memorable Quotes</h3>
+      <blockquote class="quote" id="quoteText">"Tonight's the night."</blockquote>
+      <div class="quote-controls">
+        <button data-quote="1" class="small">Tonight's the night.</button>
+        <button data-quote="2" class="small">"I am what I am."</button>
+        <button data-quote="3" class="small">"If I believe in anything, it's that people are okay."</button>
+      </div>
+    </section>
+
+    <section id="timeline" class="card">
+      <h3>Episode Timeline (Sample)</h3>
+      <ol class="timeline">
+        <li><strong>S1E1</strong> — Introduction to Dexter and his double life.</li>
+        <li><strong>S2</strong> — The consequences of a killer on the loose.</li>
+        <li><strong>S4</strong> — A major turning point and a new antagonist.</li>
+      </ol>
+      <p class="muted">Tip: Expand this list with favorite episodes or season highlights.</p>
+    </section>
+
+    <section id="gallery" class="card">
+      <h3>Gallery</h3>
+      <div class="gallery-grid">
+        <img src="https://via.placeholder.com/300x200?text=Scene+1" alt="Scene 1" data-full="https://via.placeholder.com/1000x800?text=Scene+1" />
+        <img src="https://via.placeholder.com/300x200?text=Scene+2" alt="Scene 2" data-full="https://via.placeholder.com/1000x800?text=Scene+2" />
+        <img src="https://via.placeholder.com/300x200?text=Scene+3" alt="Scene 3" data-full="https://via.placeholder.com/1000x800?text=Scene+3" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Fan-made character intro. Replace images and text as desired.</p>
+    </div>
+  </footer>
+
+  <!-- Modal for gallery -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+    <img id="modalImg" src="" alt="" />
+    <p id="modalCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
